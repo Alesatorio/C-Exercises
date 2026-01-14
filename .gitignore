@@ -1,0 +1,13 @@
+# Ignora arquivos executáveis do Windows
+*.exe
+
+# Ignora a pasta de configurações do VS Code
+.vscode/
+
+# Ignora a pasta de saída
+output/
+
+# Ignora arquivos temporários de compilação
+*.o
+bye.cpp
+menor e maior.cpp
